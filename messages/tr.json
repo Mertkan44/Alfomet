@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "ANA SAYFA",
+    "corporate": "KURUMSAL",
+    "products": "ÜRÜNLER",
+    "services": "HİZMETLERİMİZ",
+    "sectors": "SEKTÖRLER",
+    "quality": "KALİTE",
+    "contact": "İLETİŞİM"
+  },
+  "cta": {
+    "getQuote": "TEKLİF AL",
+    "viewProducts": "ÜRÜNLERİ İNCELE",
+    "viewDetails": "Detayları incele",
+    "quoteForm": "TEKLİF FORMU",
+    "showOnMap": "HARİTADA GÖSTER",
+    "send": "GÖNDER",
+    "sending": "GÖNDERİLİYOR..."
+  },
+  "hero": {
+    "eyebrow": "Alüminyum Tedariği",
+    "title1": "Alüminyum",
+    "title2": "Tedariğinde",
+    "title3": "Güvenin Adresi",
+    "description": "2013 yılından bu yana farklı sektörlere yüksek kaliteli alüminyum yassı mamul tedariği sağlıyoruz.",
+    "imagePlaceholder": "Alüminyum rulo görseli"
+  },
+  "stats": {
+    "since": "Yılından Beri",
+    "deliveries": "Başarılı Teslimat",
+    "sectors": "FARKLI",
+    "sectorsLabel": "Sektöre Tedarik",
+    "coverage": "TÜRKİYE GENELİ",
+    "coverageLabel": "Hızlı ve Güvenli Sevkiyat"
+  },
+  "sectionEyebrow": {
+    "products": "ÜRÜNLERİMİZ",
+    "services": "HİZMETLERİMİZ"
+  },
+  "whyAlfomet": {
+    "eyebrow": "NEDEN ALFOMET?",
+    "title": "Güvenilir. Hızlı. Kaliteli."
+  },
+  "footer": {
+    "getQuoteTitle": "TEKLİF ALIN",
+    "getQuoteText": "İhtiyacınız olan ürün ve hizmetler için bizimle iletişime geçin, size özel çözümler sunalım.",
+    "contactTitle": "İLETİŞİM",
+    "reachUsTitle": "BİZE ULAŞIN",
+    "whatsapp": "WhatsApp",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "form": {
+    "name": "Ad Soyad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "message": "Mesajınız",
+    "success": "Talebiniz alındı, en kısa sürede sizinle iletişime geçeceğiz.",
+    "error": "Bir hata oluştu, lütfen tekrar deneyin."
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil.",
+    "backHome": "Ana sayfaya dön"
+  },
+  "pages": {
+    "kurumsal": {
+      "title": "Kuruluş Hikayemiz",
+      "targetAudienceTitle": "Hedef Kitlemiz"
+    },
+    "urunler": {
+      "title": "Ürünlerimiz",
+      "backToList": "Tüm ürünlere dön"
+    },
+    "hizmetler": {
+      "title": "Hizmetlerimiz"
+    },
+    "sektorler": {
+      "title": "Faaliyet Gösterdiğimiz Sektörler"
+    },
+    "kalite": {
+      "title": "Kalite Anlayışımız",
+      "certificatesNote": "Sertifika görseli eklenecek"
+    },
+    "iletisim": {
+      "title": "İletişim",
+      "formTitle": "Bize Ulaşın",
+      "formSubtitle": "Aşağıdaki formu doldurun, talebinizle ilgili en kısa sürede size dönüş yapalım."
+    }
+  }
+}

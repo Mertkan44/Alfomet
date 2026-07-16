@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "HOME",
+    "corporate": "CORPORATE",
+    "products": "PRODUCTS",
+    "services": "SERVICES",
+    "sectors": "SECTORS",
+    "quality": "QUALITY",
+    "contact": "CONTACT"
+  },
+  "cta": {
+    "getQuote": "GET A QUOTE",
+    "viewProducts": "VIEW PRODUCTS",
+    "viewDetails": "View details",
+    "quoteForm": "QUOTE FORM",
+    "showOnMap": "SHOW ON MAP",
+    "send": "SEND",
+    "sending": "SENDING..."
+  },
+  "hero": {
+    "eyebrow": "Aluminum Supply",
+    "title1": "Your Trusted",
+    "title2": "Address in",
+    "title3": "Aluminum Supply",
+    "description": "Since 2013 we have been supplying high-quality aluminum flat products to a wide range of industries.",
+    "imagePlaceholder": "Aluminum coil image"
+  },
+  "stats": {
+    "since": "Since",
+    "deliveries": "Successful Deliveries",
+    "sectors": "DIFFERENT",
+    "sectorsLabel": "Sectors Supplied",
+    "coverage": "NATIONWIDE",
+    "coverageLabel": "Fast & Reliable Shipping"
+  },
+  "sectionEyebrow": {
+    "products": "OUR PRODUCTS",
+    "services": "OUR SERVICES"
+  },
+  "whyAlfomet": {
+    "eyebrow": "WHY ALFOMET?",
+    "title": "Reliable. Fast. Quality."
+  },
+  "footer": {
+    "getQuoteTitle": "GET A QUOTE",
+    "getQuoteText": "Get in touch with us for the products and services you need, and let us offer you a tailored solution.",
+    "contactTitle": "CONTACT",
+    "reachUsTitle": "REACH US",
+    "whatsapp": "WhatsApp",
+    "rights": "All rights reserved."
+  },
+  "form": {
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Your Message",
+    "success": "Your request has been received, we will get back to you shortly.",
+    "error": "Something went wrong, please try again."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist.",
+    "backHome": "Back to home"
+  },
+  "pages": {
+    "kurumsal": {
+      "title": "Our Story",
+      "targetAudienceTitle": "Who We Serve"
+    },
+    "urunler": {
+      "title": "Our Products",
+      "backToList": "Back to all products"
+    },
+    "hizmetler": {
+      "title": "Our Services"
+    },
+    "sektorler": {
+      "title": "Industries We Serve"
+    },
+    "kalite": {
+      "title": "Our Approach to Quality",
+      "certificatesNote": "Certificate image coming soon"
+    },
+    "iletisim": {
+      "title": "Contact",
+      "formTitle": "Get in Touch",
+      "formSubtitle": "Fill out the form below and we will get back to you about your request as soon as possible."
+    }
+  }
+}

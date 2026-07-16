@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Brand red — sampled directly from the client-supplied real logo file
+     (public/images/logo/logo-alfomet.png). */
+  --color-brand-red: #e6171e;
+  --color-brand-red-dark: #b81218;
+  --color-brand-black: #111111;
+  --color-brand-gray-50: #f7f7f7;
+  --color-brand-gray-100: #f1f1f1;
+  --color-brand-gray-200: #e5e5e5;
+  --color-brand-gray-300: #d4d4d4;
+  --color-brand-gray-400: #a3a3a3;
+  --color-brand-gray-600: #525252;
+  --color-brand-gray-700: #3f3f3f;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-brand-black);
+}
