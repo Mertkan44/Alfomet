@@ -69,7 +69,11 @@
     },
     "urunler": {
       "title": "Our Products",
-      "backToList": "Back to all products"
+      "backToList": "Back to all products",
+      "featuresTitle": "Key Features",
+      "ctaTitle": "Get a quote for this product",
+      "ctaText": "Contact us for supply in the sizes and quantities you need.",
+      "otherProducts": "Other Products"
     },
     "hizmetler": {
       "title": "Our Services"

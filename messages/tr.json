@@ -69,7 +69,11 @@
     },
     "urunler": {
       "title": "Ürünlerimiz",
-      "backToList": "Tüm ürünlere dön"
+      "backToList": "Tüm ürünlere dön",
+      "featuresTitle": "Öne Çıkan Özellikler",
+      "ctaTitle": "Bu ürün için teklif alın",
+      "ctaText": "İhtiyacınıza uygun ölçü ve miktarlarda tedarik için bizimle iletişime geçin.",
+      "otherProducts": "Diğer Ürünlerimiz"
     },
     "hizmetler": {
       "title": "Hizmetlerimiz"
