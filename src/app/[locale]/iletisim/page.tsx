@@ -5,6 +5,7 @@ import { getContent } from "@/content";
 import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/sections/PageHeader";
 import { ContactForm } from "@/components/sections/ContactForm";
+import { WhatsAppFloatButton } from "@/components/ui/WhatsAppFloatButton";
 
 export default async function IletisimPage({
   params,
@@ -69,6 +70,11 @@ export default async function IletisimPage({
           </div>
         </Container>
       </section>
+
+      <WhatsAppFloatButton
+        whatsappHref={contact.whatsappHref}
+        label={t("cta.whatsappChat")}
+      />
     </>
   );
 }
