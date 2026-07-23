@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { setRequestLocale, getTranslations } from "next-intl/server";
 import { Geist, Geist_Mono } from "next/font/google";
 import { routing, type Locale } from "@/i18n/routing";
+import { getContent } from "@/content";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { WhatsAppFloatButton } from "@/components/ui/WhatsAppFloatButton";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -42,6 +44,9 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale as Locale);
 
+  const t = await getTranslations();
+  const { contact } = getContent(locale as Locale);
+
   return (
     <html
       lang={locale}
@@ -52,6 +57,10 @@ export default async function LocaleLayout({
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
+          <WhatsAppFloatButton
+            whatsappHref={contact.whatsappHref}
+            label={t("cta.whatsappChat")}
+          />
         </NextIntlClientProvider>
       </body>
     </html>
