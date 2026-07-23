@@ -84,21 +84,24 @@ export const content: SiteContent = {
         image: "/images/services/fason-laklama.jpg",
       },
       {
-        variant: "icon",
+        variant: "photo",
         title: "Özel Ölçü Kesim",
         description:
           "Talebinize uygun boy kesim hizmeti gerçekleştiriyoruz.",
+        image: "/images/services/ozel-olcu-kesim.svg",
       },
       {
-        variant: "icon",
+        variant: "photo",
         title: "Paketleme",
         description:
           "Ürünlerinizi güvenli ve özenli şekilde paketliyoruz.",
+        image: "/images/services/paketleme.svg",
       },
       {
-        variant: "icon",
+        variant: "photo",
         title: "Sevkiyat",
         description: "Zamanında ve güvenli teslimat sağlıyoruz.",
+        image: "/images/services/sevkiyat.svg",
       },
     ],
   },
