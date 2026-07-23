@@ -88,20 +88,20 @@ export const content: SiteContent = {
         title: "Özel Ölçü Kesim",
         description:
           "Talebinize uygun boy kesim hizmeti gerçekleştiriyoruz.",
-        image: "/images/services/ozel-olcu-kesim.svg",
+        image: "/images/services/ozel-olcu-kesim.jpg",
       },
       {
         variant: "photo",
         title: "Paketleme",
         description:
           "Ürünlerinizi güvenli ve özenli şekilde paketliyoruz.",
-        image: "/images/services/paketleme.svg",
+        image: "/images/services/paketleme.jpg",
       },
       {
         variant: "photo",
         title: "Sevkiyat",
         description: "Zamanında ve güvenli teslimat sağlıyoruz.",
-        image: "/images/services/sevkiyat.svg",
+        image: "/images/services/sevkiyat.jpg",
       },
     ],
   },
