@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/routing";
 import { getContent } from "@/content";
 import { Container } from "@/components/ui/Container";
 import { AdvantageItem } from "@/components/ui/AdvantageItem";
+import { Reveal } from "@/components/ui/Reveal";
 
 const icons: LucideIcon[] = [Timer, BadgeCheck, Tag, Headphones, ShieldCheck];
 
@@ -26,7 +27,7 @@ export async function WhyAlfomet() {
       />
       <div className="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black/95 to-brand-black/70" />
       <Container className="relative flex flex-col gap-12">
-        <div className="flex flex-col gap-2">
+        <Reveal className="flex flex-col gap-2">
           <span className="text-sm font-bold tracking-widest text-brand-red">
             {t("eyebrow")}
           </span>
@@ -34,16 +35,17 @@ export async function WhyAlfomet() {
             {t("title")}
           </h2>
           <span className="mt-2 h-1 w-16 bg-brand-red" />
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
           {home.whyAlfometAdvantages.map((advantage, i) => (
-            <AdvantageItem
-              key={advantage.title}
-              icon={icons[i] ?? ShieldCheck}
-              title={advantage.title}
-              description={advantage.description}
-            />
+            <Reveal key={advantage.title} delay={i * 100}>
+              <AdvantageItem
+                icon={icons[i] ?? ShieldCheck}
+                title={advantage.title}
+                description={advantage.description}
+              />
+            </Reveal>
           ))}
         </div>
       </Container>
