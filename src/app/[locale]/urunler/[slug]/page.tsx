@@ -11,6 +11,7 @@ import { PageHeader } from "@/components/sections/PageHeader";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProductCard } from "@/components/ui/ProductCard";
 import { Button } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
 
 export function generateStaticParams() {
   return trContent.urunler.products.map((product) => ({ slug: product.slug }));
@@ -49,7 +50,7 @@ export default async function ProductDetailPage({
           </Link>
 
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
-            <div className="relative aspect-square w-full overflow-hidden bg-brand-gray-100">
+            <Reveal direction="left" className="relative aspect-square w-full overflow-hidden bg-brand-gray-100">
               <Image
                 src={product.image}
                 alt={product.title}
@@ -57,8 +58,8 @@ export default async function ProductDetailPage({
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
               />
-            </div>
-            <div className="flex flex-col gap-8">
+            </Reveal>
+            <Reveal direction="right" delay={150} className="flex flex-col gap-8">
               <p className="text-sm leading-relaxed text-brand-gray-600">
                 {product.description}
               </p>
@@ -91,23 +92,26 @@ export default async function ProductDetailPage({
                   {t("cta.getQuote")}
                 </Button>
               </div>
-            </div>
+            </Reveal>
           </div>
         </Container>
       </section>
 
       <section className="border-t border-brand-gray-200 bg-brand-gray-50 py-16 lg:py-20">
         <Container className="flex flex-col gap-10">
-          <SectionHeading title={t("pages.urunler.otherProducts")} />
+          <Reveal>
+            <SectionHeading title={t("pages.urunler.otherProducts")} />
+          </Reveal>
           <div className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
-            {otherProducts.map((p) => (
-              <ProductCard
-                key={p.slug}
-                title={p.title}
-                slug={p.slug}
-                image={p.image}
-                viewDetailsLabel={t("cta.viewDetails")}
-              />
+            {otherProducts.map((p, i) => (
+              <Reveal key={p.slug} delay={i * 75}>
+                <ProductCard
+                  title={p.title}
+                  slug={p.slug}
+                  image={p.image}
+                  viewDetailsLabel={t("cta.viewDetails")}
+                />
+              </Reveal>
             ))}
           </div>
         </Container>

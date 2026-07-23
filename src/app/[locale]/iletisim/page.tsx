@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/sections/PageHeader";
 import { ContactForm } from "@/components/sections/ContactForm";
 import { WhatsAppFloatButton } from "@/components/ui/WhatsAppFloatButton";
+import { Reveal } from "@/components/ui/Reveal";
 
 export default async function IletisimPage({
   params,
@@ -24,7 +25,7 @@ export default async function IletisimPage({
 
       <section className="py-16 lg:py-20">
         <Container className="grid grid-cols-1 gap-14 lg:grid-cols-5">
-          <div className="flex flex-col gap-6 lg:col-span-2">
+          <Reveal direction="left" className="flex flex-col gap-6 lg:col-span-2">
             <h2 className="text-xl font-extrabold text-brand-black">
               {t("footer.contactTitle")}
             </h2>
@@ -55,9 +56,9 @@ export default async function IletisimPage({
               <MessageCircle className="size-4 shrink-0 text-brand-red" />
               {t("footer.whatsapp")}: {contact.whatsapp}
             </a>
-          </div>
+          </Reveal>
 
-          <div className="flex flex-col gap-6 lg:col-span-3">
+          <Reveal direction="right" delay={150} className="flex flex-col gap-6 lg:col-span-3">
             <div className="flex flex-col gap-2">
               <h2 className="text-xl font-extrabold text-brand-black">
                 {t("pages.iletisim.formTitle")}
@@ -67,7 +68,7 @@ export default async function IletisimPage({
               </p>
             </div>
             <ContactForm />
-          </div>
+          </Reveal>
         </Container>
       </section>
 

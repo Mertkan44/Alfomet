@@ -4,6 +4,7 @@ import type { Locale } from "@/i18n/routing";
 import { getContent } from "@/content";
 import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/sections/PageHeader";
+import { Reveal } from "@/components/ui/Reveal";
 
 export default async function KurumsalPage({
   params,
@@ -22,7 +23,7 @@ export default async function KurumsalPage({
 
       <section className="py-16 lg:py-20">
         <Container className="grid grid-cols-1 gap-14 lg:grid-cols-3">
-          <div className="flex flex-col gap-5 lg:col-span-2">
+          <Reveal direction="left" className="flex flex-col gap-5 lg:col-span-2">
             {kurumsal.foundingStory.map((paragraph, i) => (
               <p key={i} className="text-sm leading-relaxed text-brand-gray-600">
                 {paragraph}
@@ -35,9 +36,9 @@ export default async function KurumsalPage({
             <p className="text-sm leading-relaxed text-brand-gray-600">
               {kurumsal.targetAudience}
             </p>
-          </div>
+          </Reveal>
 
-          <div className="flex flex-col gap-4">
+          <Reveal direction="right" delay={150} className="flex flex-col gap-4">
             <h2 className="text-xl font-extrabold text-brand-black">
               {kurumsal.differentiatorsTitle}
             </h2>
@@ -52,7 +53,7 @@ export default async function KurumsalPage({
                 </li>
               ))}
             </ul>
-          </div>
+          </Reveal>
         </Container>
       </section>
     </>
