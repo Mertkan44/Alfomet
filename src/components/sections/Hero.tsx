@@ -33,15 +33,15 @@ export async function Hero() {
         <div className="relative mx-auto w-full max-w-[600px] lg:ml-0 lg:mr-[-8px] xl:max-w-[620px]">
           <div
             aria-hidden
-            className="absolute left-1/2 top-1/2 z-0 aspect-square w-[80%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-br from-brand-red/15 via-brand-black/5 to-transparent blur-2xl lg:hidden"
+            className="absolute left-1/2 top-1/2 z-0 aspect-square w-[72%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-gray-50 lg:hidden"
           />
           <div
             aria-hidden
-            className="absolute right-1 top-1/2 z-0 hidden aspect-square w-[62%] -translate-y-1/2 rounded-full border-[3px] border-transparent border-r-brand-red border-t-brand-black lg:block xl:-right-2"
+            className="absolute left-1/2 top-1/2 z-0 aspect-square w-[58%] -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-transparent border-r-brand-red border-t-brand-black lg:left-auto lg:right-1 lg:w-[62%] lg:translate-x-0 xl:-right-2"
           />
           <div
             aria-hidden
-            className="absolute right-1 top-1/2 z-0 hidden aspect-square w-[62%] -translate-y-1/2 rounded-full border-[3px] border-transparent border-b-brand-red lg:block xl:-right-2"
+            className="absolute left-1/2 top-1/2 z-0 aspect-square w-[58%] -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-transparent border-b-brand-red lg:left-auto lg:right-1 lg:w-[62%] lg:translate-x-0 xl:-right-2"
           />
           <div className="relative z-10 aspect-[1.5] w-full overflow-visible sm:aspect-[1.62] lg:aspect-[1.42] xl:aspect-[1.5]">
             <div
