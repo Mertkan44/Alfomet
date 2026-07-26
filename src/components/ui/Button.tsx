@@ -6,7 +6,7 @@ type Variant = "primary" | "secondary" | "ghost";
 type Size = "md" | "sm";
 
 const baseClasses =
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold tracking-wide transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red";
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold tracking-wide transition-[color,background-color,border-color,transform] duration-[180ms] ease-[var(--ease-smooth)] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red";
 
 const variantClasses: Record<Variant, string> = {
   primary: "bg-brand-red text-white hover:bg-brand-red-dark",

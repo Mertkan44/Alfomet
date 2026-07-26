@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/Button";
+import { cn } from "@/lib/cn";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -85,16 +86,28 @@ export function ContactForm() {
         {status === "submitting" ? t("cta.sending") : t("cta.send")}
       </Button>
 
-      {status === "success" && (
-        <p className="text-sm font-semibold text-green-700">
-          {t("form.success")}
-        </p>
-      )}
-      {status === "error" && (
-        <p className="text-sm font-semibold text-brand-red">
-          {t("form.error")}
-        </p>
-      )}
+      <div
+        aria-live="polite"
+        className={cn(
+          "grid transition-all duration-300 ease-[var(--ease-smooth)]",
+          status === "success" || status === "error"
+            ? "grid-rows-[1fr] opacity-100 blur-0"
+            : "grid-rows-[0fr] opacity-0 blur-[4px]",
+        )}
+      >
+        <div className="overflow-hidden">
+          {status === "success" && (
+            <p className="pt-1 text-sm font-semibold text-green-700">
+              {t("form.success")}
+            </p>
+          )}
+          {status === "error" && (
+            <p className="pt-1 text-sm font-semibold text-brand-red">
+              {t("form.error")}
+            </p>
+          )}
+        </div>
+      </div>
     </form>
   );
 }

@@ -19,7 +19,7 @@ export function LocaleSwitcher() {
             type="button"
             onClick={() => router.replace(pathname, { locale: loc })}
             className={cn(
-              "uppercase transition-colors",
+              "uppercase transition-colors duration-200 ease-[var(--ease-smooth)]",
               locale === loc
                 ? "text-brand-black"
                 : "text-brand-gray-400 hover:text-brand-red",

@@ -3,7 +3,6 @@ import type { Locale } from "@/i18n/routing";
 import { getContent } from "@/content";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/ui/Logo";
-import { InstagramIcon, LinkedInIcon } from "@/components/ui/SocialIcons";
 
 export async function BottomBar({ locale }: { locale: Locale }) {
   const t = await getTranslations();
@@ -33,18 +32,12 @@ export async function BottomBar({ locale }: { locale: Locale }) {
           <Link
             key={link.href}
             href={link.href}
-            className="text-xs font-bold tracking-wide text-white/80 transition-colors hover:text-white"
+            className="text-xs font-bold tracking-wide text-white/80 transition-colors duration-200 ease-[var(--ease-smooth)] hover:text-white"
           >
             {link.label}
           </Link>
         ))}
       </nav>
-
-      {/* TODO(client): link to real social profiles once URLs are supplied */}
-      <div className="flex gap-5 text-white/80">
-        <LinkedInIcon className="size-5" />
-        <InstagramIcon className="size-5" />
-      </div>
     </div>
   );
 }

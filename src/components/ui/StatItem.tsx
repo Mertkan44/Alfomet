@@ -1,5 +1,6 @@
 import type { LucideIcon } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { CountUp } from "./CountUp";
 
 export function StatItem({
   icon,
@@ -24,7 +25,7 @@ export function StatItem({
       <Icon className="size-8 shrink-0 text-brand-black" strokeWidth={1.75} />
       <div className="flex flex-col items-center lg:items-start">
         <span className="text-lg font-extrabold leading-tight text-brand-red">
-          {value}
+          <CountUp value={value} />
         </span>
         <span className="text-sm leading-tight text-brand-black">{label}</span>
       </div>

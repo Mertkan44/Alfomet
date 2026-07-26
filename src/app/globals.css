@@ -16,9 +16,24 @@
   --color-brand-gray-400: #a3a3a3;
   --color-brand-gray-600: #525252;
   --color-brand-gray-700: #3f3f3f;
+
+  /* Shared motion easing — used instead of default `ease` for anything
+     that transitions, so timing feels consistent site-wide. */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body {
   background: #ffffff;
   color: var(--color-brand-black);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

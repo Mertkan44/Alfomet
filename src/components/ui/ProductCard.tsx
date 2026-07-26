@@ -24,7 +24,7 @@ export function ProductCard({
           alt={title}
           fill
           sizes="(min-width: 1024px) 16vw, 45vw"
-          className="object-cover transition-transform duration-300 group-hover:scale-105"
+          className="object-cover transition-transform duration-300 ease-[var(--ease-smooth)] group-hover:scale-105"
         />
       </div>
       <div className="flex flex-1 flex-col gap-3 p-5">

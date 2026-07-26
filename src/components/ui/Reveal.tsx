@@ -6,9 +6,9 @@ import { cn } from "@/lib/cn";
 type Direction = "up" | "left" | "right";
 
 const hiddenByDirection: Record<Direction, string> = {
-  up: "opacity-0 translate-y-8",
-  left: "opacity-0 -translate-x-8",
-  right: "opacity-0 translate-x-8",
+  up: "opacity-0 translate-y-[10px] blur-[4px]",
+  left: "opacity-0 -translate-x-[10px] blur-[4px]",
+  right: "opacity-0 translate-x-[10px] blur-[4px]",
 };
 
 export function Reveal({
@@ -47,8 +47,10 @@ export function Reveal({
     <div
       ref={ref}
       className={cn(
-        "transition-all duration-700 ease-out",
-        visible ? "opacity-100 translate-x-0 translate-y-0" : hiddenByDirection[direction],
+        "transition-all duration-[600ms] ease-[var(--ease-smooth)]",
+        visible
+          ? "opacity-100 translate-x-0 translate-y-0 blur-0"
+          : hiddenByDirection[direction],
         className,
       )}
       style={{ transitionDelay: visible ? `${delay}ms` : "0ms" }}
