@@ -42,6 +42,15 @@ export default async function IletisimPage({
               <Mail className="size-4 shrink-0 text-brand-red" />
               {contact.email}
             </a>
+            {contact.email2 && (
+              <a
+                href={`mailto:${contact.email2}`}
+                className="flex items-center gap-3 text-sm text-brand-gray-600 hover:text-brand-red"
+              >
+                <Mail className="size-4 shrink-0 text-brand-red" />
+                {contact.email2}
+              </a>
+            )}
             <div className="flex items-start gap-3 text-sm text-brand-gray-600">
               <MapPin className="size-4 shrink-0 text-brand-red" />
               <span>{contact.address.join(" ")}</span>

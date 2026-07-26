@@ -150,6 +150,7 @@ export const content: SiteContent = {
     phone: "+90 (212) 549 84 34",
     phoneHref: "+902125498434",
     email: "info@alfomet.com.tr",
+    email2: "demir@alfomet.com.tr",
     address: [
       "İkitelli OSB, Metal İş Industrial Site,",
       "A1 Block No:12, Başakşehir / ISTANBUL, Türkiye",

@@ -33,6 +33,10 @@ export async function Hero() {
         <div className="relative mx-auto w-full max-w-[600px] lg:ml-0 lg:mr-[-8px] xl:max-w-[620px]">
           <div
             aria-hidden
+            className="absolute left-1/2 top-1/2 z-0 aspect-square w-[80%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-br from-brand-red/15 via-brand-black/5 to-transparent blur-2xl lg:hidden"
+          />
+          <div
+            aria-hidden
             className="absolute right-1 top-1/2 z-0 hidden aspect-square w-[62%] -translate-y-1/2 rounded-full border-[3px] border-transparent border-r-brand-red border-t-brand-black lg:block xl:-right-2"
           />
           <div

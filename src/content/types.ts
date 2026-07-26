@@ -49,6 +49,7 @@ export interface ContactContent {
   phone: string;
   phoneHref: string;
   email: string;
+  email2?: string;
   address: string[];
   whatsapp: string;
   whatsappHref: string;
