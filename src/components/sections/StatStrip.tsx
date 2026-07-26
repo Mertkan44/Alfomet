@@ -16,7 +16,7 @@ export async function StatStrip() {
 
   return (
     <section className="border-y border-brand-gray-200 bg-brand-gray-50">
-      <Container className="grid grid-cols-1 gap-y-7 py-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-y-0">
+      <Container className="grid grid-cols-2 gap-x-6 gap-y-8 py-8 lg:grid-cols-4 lg:gap-y-0">
         {stats.map((stat, index) => (
           <Reveal key={stat.label} delay={index * 100}>
             <StatItem

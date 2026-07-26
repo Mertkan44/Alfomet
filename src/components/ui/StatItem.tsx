@@ -15,9 +15,14 @@ export function StatItem({
   const Icon = icon;
 
   return (
-    <div className={cn("flex items-center gap-5 lg:justify-center", className)}>
+    <div
+      className={cn(
+        "flex flex-col items-center gap-2 text-center lg:flex-row lg:justify-center lg:gap-5 lg:text-left",
+        className,
+      )}
+    >
       <Icon className="size-8 shrink-0 text-brand-black" strokeWidth={1.75} />
-      <div className="flex flex-col">
+      <div className="flex flex-col items-center lg:items-start">
         <span className="text-lg font-extrabold leading-tight text-brand-red">
           {value}
         </span>
