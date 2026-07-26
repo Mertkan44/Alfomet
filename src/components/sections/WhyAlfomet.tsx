@@ -37,16 +37,30 @@ export async function WhyAlfomet() {
           <span className="mt-2 h-1 w-16 bg-brand-red" />
         </Reveal>
 
-        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
-          {home.whyAlfometAdvantages.map((advantage, i) => (
-            <Reveal key={advantage.title} delay={i * 100}>
-              <AdvantageItem
-                icon={icons[i] ?? ShieldCheck}
-                title={advantage.title}
-                description={advantage.description}
-              />
-            </Reveal>
-          ))}
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 sm:gap-8 lg:grid-cols-5">
+          {home.whyAlfometAdvantages.map((advantage, i) => {
+            const isOrphan =
+              i === home.whyAlfometAdvantages.length - 1 &&
+              home.whyAlfometAdvantages.length % 2 !== 0;
+
+            return (
+              <Reveal
+                key={advantage.title}
+                delay={i * 100}
+                className={
+                  isOrphan
+                    ? "col-span-2 mx-auto w-full max-w-[180px] sm:col-span-1 sm:max-w-none"
+                    : ""
+                }
+              >
+                <AdvantageItem
+                  icon={icons[i] ?? ShieldCheck}
+                  title={advantage.title}
+                  description={advantage.description}
+                />
+              </Reveal>
+            );
+          })}
         </div>
       </Container>
     </section>
