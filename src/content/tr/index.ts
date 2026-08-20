@@ -150,12 +150,12 @@ export const content: SiteContent = {
     email: "info@alfomet.com.tr",
     email2: "demir@alfomet.com.tr",
     address: [
-      "İkitelli OSB Mah. Metal İş San. Sit.",
-      "A1 Blok No:12 Başakşehir / İSTANBUL",
+      "İkitelli OSB Mah. Esot San. Sit.",
+      "D Blok Başakşehir, İstanbul",
     ],
     whatsapp: "+90 530 123 22 12",
     whatsappHref: "905301232212",
     companyName: "Alfomet Alüminyum San. ve Tic. Ltd. Şti.",
-    mapUrl: "https://maps.google.com/?q=Ikitelli+OSB+Basaksehir+Istanbul",
+    mapUrl: "https://maps.google.com/?q=Ikitelli+OSB+Esot+Sanayi+Sitesi+D+Blok+Basaksehir+Istanbul",
   },
 };
